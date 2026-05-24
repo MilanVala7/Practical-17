@@ -1,0 +1,14 @@
+﻿global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.AspNetCore.Authorization;
+global using System.ComponentModel.DataAnnotations;
+global using System.ComponentModel.DataAnnotations.Schema;
+global using Practical_17.Models;
+global using Practical_17.DTOs.Auth;
+global using Practical_17.DTOs.Student;
+global using Practical_17.Interfaces;
+global using Practical_17.Data;
+global using System.Security.Claims;
+global using Microsoft.IdentityModel.Tokens;
+global using System.IdentityModel.Tokens.Jwt;
+global using System.Text;
